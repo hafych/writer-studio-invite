@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta name="referrer" content="no-referrer">
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'self'; img-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    >
+    <title>Join in Writer Studio</title>
+    <link rel="stylesheet" href="../assets/styles.css">
+    <script src="../assets/join.js" defer></script>
+  </head>
+  <body>
+    <main class="shell">
+      <section class="card" aria-labelledby="page-title">
+        <div class="mark" aria-hidden="true">W</div>
+        <p class="eyebrow">Writer Studio</p>
+
+        <div id="valid-invite" hidden>
+          <h1 id="page-title" data-copy="title">You’ve been invited to collaborate</h1>
+          <p class="lede" data-copy="body">
+            Open Writer Studio to review the invitation and join the shared book.
+          </p>
+
+          <div class="status" role="status" aria-live="polite">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="status-text" data-copy="ready">Invitation is ready</span>
+          </div>
+
+          <a id="open-app" class="primary" href="#" data-copy="open">
+            Open Writer Studio
+          </a>
+          <button id="copy-link" class="secondary" type="button" data-copy="copy">
+            Copy app link
+          </button>
+
+          <p class="hint" data-copy="hint">
+            If the app does not open automatically, use the button above.
+          </p>
+        </div>
+
+        <div id="invalid-invite" hidden>
+          <h1 id="invalid-title" data-copy="invalidTitle">This invitation link is incomplete</h1>
+          <p class="lede" data-copy="invalidBody">
+            Ask the book owner to send you a new Writer Studio invitation.
+          </p>
+        </div>
+
+        <noscript>
+          <h1>JavaScript is required</h1>
+          <p class="lede">
+            Enable JavaScript to open this invitation in Writer Studio.
+          </p>
+        </noscript>
+      </section>
+    </main>
+  </body>
+</html>
